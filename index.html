@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SplitEase - Split Expenses</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h1>SplitEase</h1>
+
+    <nav>
+      <ul>
+        <li class="active">Dashboard</li>
+        <li>Friends</li>
+        <li>Groups</li>
+        <li>Activity</li>
+      </ul>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content">
+
+    <header class="top-bar">
+      <h2>Dashboard</h2>
+      <button class="add-btn">+ Add Expense</button>
+    </header>
+
+    <!-- Balance Summary -->
+    <section class="summary-container">
+
+      <div class="summary-card">
+        <h3>Total Balance</h3>
+        <p class="balance">₹0.00</p>
+      </div>
+
+      <div class="summary-card green-card">
+        <h3>You Are Owed</h3>
+        <p class="green">₹0.00</p>
+      </div>
+
+      <div class="summary-card red-card">
+        <h3>You Owe</h3>
+        <p class="red">₹0.00</p>
+      </div>
+
+    </section>
+
+    <!-- Friends -->
+    <section class="section">
+      <h3>Friends</h3>
+
+      <div class="friend-card">
+        <div class="friend-info">
+          <div class="avatar">S</div>
+          <div>
+            <h4>Shaffaf</h4>
+            <p class="green">Gets back ₹250</p>
+          </div>
+        </div>
+        <button class="settle-btn">Settle</button>
+      </div>
+
+      <div class="friend-card">
+        <div class="friend-info">
+          <div class="avatar">M</div>
+          <div>
+            <h4>Shamil</h4>
+            <p class="red">Owes ₹120</p>
+          </div>
+        </div>
+        <button class="settle-btn">Settle</button>
+      </div>
+
+      <div class="friend-card">
+        <div class="friend-info">
+          <div class="avatar">B</div>
+          <div>
+            <h4>Shabeeb</h4>
+            <p>Settled Up</p>
+          </div>
+        </div>
+        <button class="settle-btn">Settle</button>
+      </div>
+
+    </section>
+
+    <!-- Recent Activity -->
+    <section class="section">
+      <h3>Recent Activity</h3>
+
+      <div class="activity-card">
+        Shaffaf paid ₹600 for Dinner
+      </div>
+
+      <div class="activity-card">
+        Shamil paid ₹300 for Fuel
+      </div>
+
+      <div class="activity-card">
+        Gani paid ₹450 for Groceries
+      </div>
+
+    </section>
+
+  </main>
+
+</body>
+</html>
